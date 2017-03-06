@@ -12,7 +12,7 @@ AxonStore is a purely static class. It contains methods to download a list of av
 * `downloadAndInstall(axonName: String) -> Bool`: Install an axon. `axonName` as provided by the remote list. Returns `true` if successful.
 * `downloadAndInstall(axonIndex: Int) -> Bool`: Install an axon. `axonIndex` as in the remote axon list. Returns `true` if successful.
 * `getInstalledAxonsList() -> Array<AxonDetails>`: List of currently installed axons.
-* remove installed axon `removeLocalAxon(axonName: String) -> Bool`
+* `removeLocalAxon(axonName: String) -> Bool`: Remove installed axon 
 
 
 **AxonServerController (Displaying Webview Axons)**
