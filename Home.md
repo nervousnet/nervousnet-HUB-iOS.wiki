@@ -8,10 +8,10 @@ Welcome to the nervousnet-HUB-iOS wiki!
 
 **AxonStore (Download / Remove Webview Axons)**
 AxonStore is a purely static class. It contains methods to download a list of available axons from the online "store" and allows you to install selected axons.
-* get list of the available axons in the online store: `getRemoteAxonList() -> Array<AxonDetails>`
-* install an axon `downloadAndInstall(axonName: String) -> Bool` axonName as provided by the remote list. Returns `true` if successful.
-* install an axon `downloadAndInstall(axonIndex: Int) -> Bool` axonIndex as in the remote axon list. Returns `true` if successful.
-* list of currently installed axons `getInstalledAxonsList() -> Array<AxonDetails>`
+* `getRemoteAxonList() -> Array<AxonDetails>`: Get a list of the available axons in the online store.
+* `downloadAndInstall(axonName: String) -> Bool`: Install an axon. `axonName` as provided by the remote list. Returns `true` if successful.
+* `downloadAndInstall(axonIndex: Int) -> Bool`: Install an axon. `axonIndex` as in the remote axon list. Returns `true` if successful.
+* `getInstalledAxonsList() -> Array<AxonDetails>`: List of currently installed axons.
 * remove installed axon `removeLocalAxon(axonName: String) -> Bool`
 
 
