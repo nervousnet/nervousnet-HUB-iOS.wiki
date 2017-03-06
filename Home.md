@@ -4,7 +4,7 @@ Welcome to the nervousnet-HUB-iOS wiki!
 * [proper Logging with XCGLogger](https://github.com/DaveWoodCom/XCGLogger)
 
 
-## A bit of API:
+## A bit of axon API:
 
 **AxonStore (Download / Remove Webview Axons)**
 AxonStore is a purely static class. It contains methods to download a list of available axons from the online "store" and allows you to install selected axons. Check out the [axon repository](https://github.com/nervousnet/nervousnet-axons/blob/master/README.md) (some information there might be a bit outdated)
@@ -20,7 +20,9 @@ Create a WebView and call loadUrl with the following URL: `http://localhost:8080
 
 
 
-### Notification Center (Publish/Subscriber - EventBus in android): 
+
+
+## Notification Center (Publish/Subscriber - EventBus in android): 
 **subscribe:**
 ```swift
     NotificationCenter.default.addObserver(self, selector: #selector(onNNEvent(_:)), name: NNEvent.name, object: nil)
