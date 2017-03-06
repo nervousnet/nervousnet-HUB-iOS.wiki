@@ -21,17 +21,17 @@ Create a WebView and call loadUrl with the following URL: `http://localhost:8080
 
 
 ### Notification Center (Publish/Subscriber - EventBus in android): 
-* subscribe: 
+**subscribe:**
 ```swift
     NotificationCenter.default.addObserver(self, selector: #selector(onNNEvent(_:)), name: NNEvent.name, object: nil)
 ```
 Here we subscribe the current object/listener (self) to events with name NNEvent.name (a string) and trigger method `onNNEvent()` if an event occurs.
-* publish:
+**publish:**
 ```swift
 NotificationCenter.default.post(name: NNEvent.name, object: nil, userInfo: event.info)
 ```
 We post an NNEvent.name and provide additional info in `userInfo` which needs to be a map (`[key : value]`)
-* unpacking event info:
+**unpacking event info:**
 ```swift
  @objc private func onNNEvent(_ notification : NSNotification)
 ```
